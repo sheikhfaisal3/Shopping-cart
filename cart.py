@@ -35,7 +35,7 @@ while True:
 print("------------------------------")
 print(f"Your total = ${total:.2f}") 
 print("------------------------------")
-buy = input("Do you want to but these products press Y for 'YES' and N for 'NO' :").lower()
+buy = input("Do you want to buy these products press Y for 'YES' and N for 'NO' :").lower()
 if buy == "y":
     print("Thank you for shopping.bye")
 else:
